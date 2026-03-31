@@ -1,0 +1,19 @@
+flowchart TD
+    A[User buka TikTok Web] --> B[Plugin Chrome MeowTrack aktif]
+    B --> C[Ambil konteks halaman dan data penting]
+    C --> D[Kirim data ke Backend]
+    D --> E[Backend proses request]
+    E --> F[Simpan ke Database]
+    F --> G[Olah data jadi insight]
+    G --> H[Kirim hasil ke Plugin]
+    H --> I[Tampilkan insight di TikTok Web]
+
+    F --> J[Histori performa creator]
+    F --> K[Compare beberapa creator]
+    F --> L[Watchlist dan alert]
+
+    style A fill:#f9f,stroke:#333,stroke-width:1px
+    style B fill:#bbf,stroke:#333,stroke-width:1px
+    style D fill:#bfb,stroke:#333,stroke-width:1px
+    style F fill:#ffd,stroke:#333,stroke-width:1px
+    style I fill:#fdd,stroke:#333,stroke-width:1px
